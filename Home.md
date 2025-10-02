@@ -100,7 +100,7 @@
 
 ## PREMIUM Прошивка для данного датчика, как собрать ее и прошить.
 
-Прошивка для данного датчика собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***LaRFS_CC2652_CO2 download***](https://ptvo.info/download/ptvo-firmware-laRFS_CC2652_CO2.zip)
+Прошивка для данного датчика собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***Latest download***](https://ptvo.info/download/ptvo-firmware-latest.zip)
 
 <div align="center">
 <img src="https://github.com/DIYZi/RFS_CC2652_CO2/blob/main/images/RFS_CC2652_CO2_PTVO1.jpg"/>
